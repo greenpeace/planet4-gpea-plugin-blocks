@@ -51,6 +51,23 @@ if ( ! class_exists( 'Accordion_List_Controller' ) ) {
 
 			$fields = [
 				[
+					'label' => __( 'Select the layout', 'planet4-gpea-blocks-backend' ),
+					'description' => __( 'Centered column puts the whole block in the middle of the page on desktop. The text alignment does not change.', 'planet4-gpea-blocks-backend' ),
+					'attr'  => 'layout',
+					'type'  => 'radio',
+					'value' => 'default',
+					'options' => [
+						[
+							'value' => 'default',
+							'label' => __( 'Default', 'planet4-gpea-blocks-backend' ),
+						],
+						[
+							'value' => 'centered-column',
+							'label' => __( 'Centered column', 'planet4-gpea-blocks-backend' ),
+						],
+					],
+				],
+				[
 					'label' => __( 'Select text-align', 'planet4-gpea-blocks-backend' ),
 					'attr'  => 'align',
 					'type'  => 'radio',

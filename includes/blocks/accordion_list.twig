@@ -7,7 +7,7 @@
 	{% endif %}
 
 	{% if ( fields ) %}
-		<section class="section-accordion-list text-align-{{ align_classname }}">
+		<section class="section-accordion-list text-align-{{ align_classname }}{{ fields.layout == 'centered-column' ? ' layout-centered-column' }}">
 			<div class="ct-container">
 			{% if fields.title %}
 				<h2>{{ fields.title }}</h2>
